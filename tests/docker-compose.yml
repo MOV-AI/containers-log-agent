@@ -44,6 +44,7 @@ x-movai-common:
       tag: "docker.{{.Name}}"
       labels: "service,robot"
       env: "MOVAI_ENV"
+      fluentd-sub-second-precision: "true"
 
 services:
   redis-master:
